@@ -1,0 +1,155 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+<style>
+
+    body {
+        background: linear-gradient(135deg, #260202, #3e1414);
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: white;
+        font-size: 30px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    form {
+        background-color: white;
+        width: 400px;
+        margin: 20px auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+    }
+
+    label {
+        font-weight: bold;
+        color: #333;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        border: 1px solid #ccc;
+        border-radius: 7px;
+        box-sizing: border-box;
+        outline: none;
+        font-size: 14px;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border: 2px solid #1d0602;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        accent-color: #25080b;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        background-color: #764ba2;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 7px;
+        cursor: pointer;
+        font-size: 15px;
+        margin-right: 10px;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+        background-color: #4b1c1c;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+</style>
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="showMessage(event)">
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" id="names" placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" id="emails" placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" id="passwords" placeholder="Enter password" required>
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" id="phonenumbers" name="phone">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" id="males"> Male
+        <input type="radio" name="gender" value="Female" id="females"> Female
+        <input type="radio" name="gender" value="Other" id="others"> Other
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob" id="dates">
+        <br><br>
+
+        <label>Country:</label><br>
+        <select name="country" id="countries">
+            <option value="">Select Country</option>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>China</option>
+            <option>USA</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30" id="addre"></textarea>
+        <br><br>
+
+        <input type="checkbox" name="terms" required>
+        I agree to the terms and conditions.
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <!-- JavaScript for Success Popup -->
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            alert("🎉 Registration Successful!");
+        }
+    </script>
+
+</body>
+</html>
